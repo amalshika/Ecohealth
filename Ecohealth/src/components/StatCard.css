@@ -1,0 +1,71 @@
+.stat-card {
+  padding: 24px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  border: 1px solid rgba(80, 222, 255, 0.16);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  animation: drift 10s ease-in-out infinite;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 32px 54px rgba(0, 0, 0, 0.35);
+}
+
+.stat-card-icon {
+  min-width: 64px;
+  min-height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  color: #ffffff;
+  font-size: 1.6rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.stat-card-content {
+  display: grid;
+  gap: 6px;
+}
+
+.stat-card-title {
+  color: #9eb5d6;
+  font-size: 0.95rem;
+}
+
+.stat-card-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #f0f8ff;
+}
+
+.stat-card-indicator {
+  font-size: 0.9rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  width: fit-content;
+  letter-spacing: 0.02em;
+}
+
+.stat-card-indicator.stable {
+  background: rgba(34, 209, 183, 0.22);
+  color: #9df9d5;
+}
+
+.stat-card-indicator.rising,
+.stat-card-indicator.high {
+  background: rgba(255, 56, 92, 0.2);
+  color: #ffb0ba;
+}
+
+.stat-card-indicator.declining {
+  background: rgba(255, 159, 79, 0.2);
+  color: #ffe5b7;
+}
+
+.stat-card-indicator.critical {
+  background: rgba(255, 160, 31, 0.2);
+  color: #fff1c3;
+}

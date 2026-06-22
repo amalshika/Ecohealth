@@ -1,0 +1,27 @@
+.scenarios-page {
+  display: grid;
+  gap: 28px;
+}
+
+.page-header {
+  padding: 28px;
+  border: 1px solid rgba(96, 212, 255, 0.16);
+  background: rgba(9, 14, 26, 0.88);
+}
+
+.page-header h1 {
+  margin: 0 0 10px;
+  color: #ccf6ff;
+  text-shadow: 0 0 20px rgba(78, 179, 255, 0.18);
+}
+
+.page-header p {
+  margin: 0;
+  color: #b8cbe9;
+}
+
+.scenario-grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}

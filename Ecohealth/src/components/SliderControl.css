@@ -1,0 +1,19 @@
+.slider-control {
+  padding: 22px;
+  display: grid;
+  gap: 14px;
+}
+
+.slider-control-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: #becae4;
+}
+
+.slider-control input[type='range'] {
+  width: 100%;
+  height: 6px;
+  accent-color: #4bb0ff;
+  border-radius: 999px;
+}

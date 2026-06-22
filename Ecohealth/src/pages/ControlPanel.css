@@ -1,0 +1,23 @@
+.control-page {
+  display: grid;
+  gap: 28px;
+}
+
+.page-header {
+  padding: 24px;
+}
+
+.page-header h1 {
+  margin: 0 0 10px;
+}
+
+.page-header p {
+  margin: 0;
+  color: #c9d5ee;
+}
+
+.control-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}

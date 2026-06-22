@@ -1,0 +1,38 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 36px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(20px);
+  background: rgba(0, 0, 0, 0.82);
+  border-bottom: 1px solid rgba(255, 81, 255, 0.18);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.navbar-brand {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: #8dff88;
+  text-shadow: 0 0 12px rgba(141, 255, 136, 0.35);
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: #e7efff;
+  transition: color 0.25s ease, transform 0.25s ease, text-shadow 0.25s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #ff72ff;
+  text-shadow: 0 0 10px rgba(255, 114, 255, 0.35);
+  transform: translateY(-2px);
+}

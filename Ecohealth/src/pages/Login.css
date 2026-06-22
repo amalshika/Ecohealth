@@ -1,0 +1,106 @@
+.login-page {
+  min-height: calc(100vh - 120px);
+  display: grid;
+  place-items: center;
+  padding: 60px 20px;
+}
+
+.login-panel {
+  width: min(100%, 520px);
+  padding: 42px 34px;
+  text-align: center;
+}
+
+.login-panel h1 {
+  margin: 18px 0 14px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: #d4f5ff;
+}
+
+.login-panel p {
+  margin-bottom: 28px;
+  color: #c9d7eb;
+  line-height: 1.65;
+}
+
+.login-buttons {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.login-form label {
+  display: grid;
+  gap: 10px;
+  text-align: left;
+  color: #c3d0e5;
+  font-size: 0.98rem;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  color: #eef4ff;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: rgba(79, 191, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(34, 178, 255, 0.12);
+}
+
+.secondary-button,
+.link-button,
+.primary-button {
+  border: none;
+  border-radius: 999px;
+  font: inherit;
+  padding: 14px 22px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.secondary-button {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e7f6ff;
+}
+
+.secondary-button:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.link-button {
+  margin-top: 18px;
+  background: transparent;
+  color: #8fdeff;
+}
+
+.link-button:hover {
+  color: #b4f6ff;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #28d7ff, #8b65ff, #ff6fb8);
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(56, 128, 255, 0.18);
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(56, 128, 255, 0.24);
+}
+
+@media (max-width: 520px) {
+  .login-buttons {
+    grid-template-columns: 1fr;
+  }
+}

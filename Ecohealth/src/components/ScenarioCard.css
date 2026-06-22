@@ -1,0 +1,117 @@
+.scenario-card {
+  padding: 28px;
+  display: grid;
+  gap: 20px;
+  border: 1px solid rgba(88, 220, 255, 0.16);
+  background: rgba(7, 13, 29, 0.92);
+  box-shadow: 0 20px 44px rgba(2, 16, 38, 0.4);
+  animation: pulseGlow 8s ease-in-out infinite;
+}
+
+.scenario-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 28px 66px rgba(2, 16, 38, 0.56);
+}
+
+.scenario-icon {
+  font-size: 2.4rem;
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.scenario-details {
+  display: grid;
+  gap: 12px;
+}
+
+.scenario-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.scenario-details h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #daf8ff;
+}
+
+.scenario-status {
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.status-stable {
+  background: rgba(34, 209, 183, 0.18);
+  color: #a6ffdf;
+}
+
+.status-alert {
+  background: rgba(255, 79, 123, 0.18);
+  color: #ffbdd0;
+}
+
+.status-critical {
+  background: rgba(255, 99, 95, 0.18);
+  color: #ffb5ab;
+}
+
+.status-high-risk {
+  background: rgba(75, 176, 255, 0.18);
+  color: #b8e9ff;
+}
+
+.status-extreme {
+  background: rgba(255, 160, 31, 0.18);
+  color: #ffd7a7;
+}
+
+.scenario-details p,
+.scenario-impact {
+  margin: 0;
+  color: #c6d2eb;
+  line-height: 1.65;
+}
+
+.scenario-impact {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.scenario-button {
+  align-self: flex-start;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(75, 176, 255, 0.95), rgba(255, 96, 148, 0.95));
+  color: #fff;
+  font-weight: 700;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.scenario-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px rgba(75, 176, 255, 0.28);
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    transform: translateY(0px);
+    box-shadow: 0 20px 44px rgba(2, 16, 38, 0.4);
+  }
+  50% {
+    transform: translateY(-4px);
+    box-shadow: 0 28px 66px rgba(2, 16, 38, 0.55);
+  }
+}

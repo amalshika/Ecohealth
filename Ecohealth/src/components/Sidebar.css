@@ -1,0 +1,33 @@
+.sidebar {
+  width: 240px;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 112px;
+}
+
+.sidebar-title {
+  font-weight: 700;
+  color: #a6ffd8;
+  margin-bottom: 8px;
+}
+
+.sidebar-menu {
+  display: grid;
+  gap: 12px;
+}
+
+.sidebar-menu a {
+  padding: 12px 14px;
+  border-radius: 16px;
+  color: #d7e1f8;
+  transition: background-color 0.24s ease, transform 0.24s ease;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+  background: rgba(75, 176, 255, 0.16);
+  transform: translateX(4px);
+}

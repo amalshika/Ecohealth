@@ -1,0 +1,153 @@
+.dashboard-page {
+  display: grid;
+  gap: 28px;
+}
+
+.dashboard-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  padding: 28px;
+}
+
+.dashboard-intro h1 {
+  margin: 0 0 10px;
+  color: #cfffb4;
+  text-shadow: 0 0 28px rgba(93, 255, 150, 0.2);
+}
+
+.dashboard-intro p {
+  margin: 0;
+  color: #d7e3ff;
+}
+
+.health-score-card {
+  min-width: 220px;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+  padding: 22px;
+}
+
+.progress-ring {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: conic-gradient(#22d17d 72%, rgba(255, 255, 255, 0.08) 0);
+  display: grid;
+  place-items: center;
+}
+
+.progress-inner {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: rgba(10, 16, 30, 0.92);
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.stats-grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.prevention-dashboard {
+  display: grid;
+  gap: 24px;
+  padding: 28px;
+  border: 1px solid rgba(75, 255, 196, 0.14);
+  background: rgba(5, 11, 21, 0.94);
+}
+
+.prevention-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.prevention-header h2 {
+  margin: 0 0 10px;
+  color: #c7f8ff;
+}
+
+.prevention-header p {
+  margin: 0;
+  color: #b9d7ef;
+}
+
+.safety-pill {
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255, 80, 115, 0.16);
+  color: #ffb9c9;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.prevention-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.prevention-card {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  background: rgba(10, 18, 34, 0.92);
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.18);
+}
+
+.prevention-card strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #e3f7ff;
+}
+
+.prevention-card p {
+  margin: 0;
+  color: #b9cfe6;
+  line-height: 1.7;
+}
+
+.wildlife-safety-card {
+  padding: 24px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(9, 15, 30, 0.96), rgba(20, 49, 76, 0.9));
+  border: 1px solid rgba(61, 182, 255, 0.18);
+}
+
+.wildlife-safety-card h3 {
+  margin: 0 0 12px;
+  color: #a6fff4;
+}
+
+.wildlife-safety-card p {
+  margin: 0 0 16px;
+  color: #c9e7f8;
+}
+
+.wildlife-safety-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #d3ecff;
+}
+
+.wildlife-safety-card li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+@media (max-width: 880px) {
+  .prevention-header {
+    flex-direction: column;
+  }
+}

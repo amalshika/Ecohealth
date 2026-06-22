@@ -1,0 +1,64 @@
+.disease-card {
+  padding: 28px;
+  display: grid;
+  gap: 18px;
+  border: 1px solid rgba(66, 255, 220, 0.16);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.disease-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(75, 176, 255, 0.28);
+  box-shadow: 0 32px 80px rgba(18, 38, 84, 0.48);
+}
+
+.disease-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.disease-card-header h3 {
+  margin: 0;
+  color: #b7f1ff;
+}
+
+.risk-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.risk-pill.high,
+.risk-pill.severe {
+  background: rgba(255, 56, 92, 0.18);
+  color: #ffb5c1;
+}
+
+.risk-pill.medium {
+  background: rgba(75, 176, 255, 0.18);
+  color: #b4e5ff;
+}
+
+.disease-meta {
+  display: grid;
+  gap: 16px;
+}
+
+.disease-meta div {
+  display: grid;
+  gap: 6px;
+}
+
+.disease-meta p {
+  margin: 0;
+  color: #d4ddf1;
+  line-height: 1.6;
+}
+
+.disease-meta strong {
+  color: #e3f7ff;
+}

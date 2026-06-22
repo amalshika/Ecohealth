@@ -1,0 +1,21 @@
+.footer {
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 24px 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #dfe5ff;
+  border-top: 1px solid rgba(233, 71, 255, 0.18);
+  background: rgba(0, 0, 0, 0.78);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.footer p:last-child {
+  color: #c2f2ff;
+}
